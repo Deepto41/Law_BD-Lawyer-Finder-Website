@@ -28,7 +28,7 @@ const Footer = () => {
 
             <a href=""><img className='w-6 mr-2' src="/C002-assets/utube.png" alt="" /></a>
 
-            <a href=""><img className='w-6' src="/public/C002-assets/Group 1171275148.png" alt="" /></a>
+            <a href=""><img className='w-6' src="/C002-assets/Group 1171275148.png" alt="" /></a>
             
          </div>
           

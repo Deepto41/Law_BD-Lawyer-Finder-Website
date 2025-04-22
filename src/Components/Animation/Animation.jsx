@@ -52,14 +52,15 @@ const Animation = () => {
             <div>
                 <div className='bg-[#0F0F0F20] rounded-lg p-6 flex flex-col gap-2'>
                     <div><img src="/C002-assets/icons8-judge-hammer-96 1.png" alt="" /></div>
-                  <div>  <CountUp start={0} end={1900}>
+                  <div>  <CountUp start={0} end={1900} >
   {({ countUpRef, start }) => (
     <div className='font-bold text-4xl'>
       <span ref={countUpRef} />
       <button className='font-bold text-4xl' onClick={start}>+</button>
     </div>
   )}
-</CountUp></div>
+</CountUp >
+</div>
 <div><p className='text-[#0F0F0F80] text-regular]'><small>Cases Initiated</small></p></div>
 
                 </div>
@@ -69,7 +70,7 @@ const Animation = () => {
 
             <div>
                 <div className='bg-[#0F0F0F20] rounded-lg p-6 flex flex-col gap-2'>
-                    <div><img src="/C002-assets/success-patients.png" alt="" /></div>
+                    <div><img src="/C002-assets/success-staffs.png" alt="" /></div>
                   <div>  <CountUp start={0} end={300}>
   {({ countUpRef, start }) => (
     <div className='font-bold text-4xl'>

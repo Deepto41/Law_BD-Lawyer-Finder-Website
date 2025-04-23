@@ -1,5 +1,6 @@
 import React from 'react';
 import { useNavigate } from 'react-router';
+import Navber from '../Navber/Navber';
 
 const Errorelement = () => {
 
@@ -12,12 +13,16 @@ const backToHome=()=>{
 
 
     return (
+        <div>
+
+           <Navber></Navber> 
         <div className='flex flex-col justify-center items-center'>
             
           <img className='w-[50%]' src="/C002-assets/Capture d’écran 2024-04-09 à 11.33.56.png" alt="" />
           <button className='btn bg-[#0EA106] text-white rounded-md' onClick={backToHome}>Back To Home</button>
             
            
+        </div>
         </div>
     );
 };

@@ -1,14 +1,21 @@
 import React from 'react';
-import { Link } from 'react-router';
+import { useNavigate } from 'react-router';
 
 const Contact = () => {
+  const navigation =useNavigate();
+
+const backToHome=()=>{
+    navigation('/');
+}
   
     return (
-        <div className='text-center'>
-          <h1>404 page not found</h1>
-          <Link to='/'> <button className='btn bg-[#0EA106] text-white rounded-md'>Back To Home</button></Link>
-          
-        </div>
+      <div className='flex flex-col justify-center items-center'>
+            
+      <img className='w-[50%]' src="/C002-assets/Capture d’écran 2024-04-09 à 11.33.56.png" alt="" />
+      <button className='btn bg-[#0EA106] text-white rounded-md' onClick={backToHome}>Back To Home</button>
+        
+       
+    </div>
     );
 };
 

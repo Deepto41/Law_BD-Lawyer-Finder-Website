@@ -34,6 +34,7 @@ export const router = createBrowserRouter([
         },
         {
             path: 'contact us',
+            errorElement:<Contact></Contact>,
           Component: Contact,
 
         }

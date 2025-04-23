@@ -10,6 +10,9 @@ import Home from '../Home/Home';
 import MyBookings from '../My-Bookings/MyBookings';
 import Blogs from '../Blogs/Blogs';
 import Contact from '../Contact/Contact';
+
+
+
 export const router = createBrowserRouter([
   {
     path: "/",
@@ -31,7 +34,7 @@ export const router = createBrowserRouter([
         },
         {
             path: 'contact us',
-            Component:Contact,
+          Component: Contact,
 
         }
     ]

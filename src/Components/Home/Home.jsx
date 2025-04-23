@@ -6,7 +6,8 @@ import Lawyear from '../Lawyear/Lawyear';
 const Home = () => {
     return (
         <div>
-           <Banner></Banner>
+        
+          <Banner></Banner>
            <Lawyear></Lawyear>
            <Animation></Animation>
            

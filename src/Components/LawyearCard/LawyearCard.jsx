@@ -1,11 +1,31 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
+import Singlecard from '../Singlecard/Singlecard';
 
-const LawyearCard = () => {
-   
+const LawyearCard = ({lawyeardata}) => {
+  
+
+const [lawyearCard,setLawyearcard]=useState([]);
+const [showall,setShowall]=useState(false);
+
+useEffect( ()=>{
+if(showall){
+    setLawyearcard(lawyeardata)
+} else{
+    setLawyearcard(lawyeardata.slice(0,6))
+}
+
+}, [lawyeardata,showall])
+
+    return (
         <div>
+   
+   {
+    lawyearCard.map(singlecard=><Singlecard key={singlecard.name} singlecard={singlecard}></Singlecard>)
+       }
+     <button className='btn bg-[#0EA106] text-white rounded-3xl lg:ml-140 md:ml-60 ml-30' onClick={()=>setShowall(!showall)}>Show All Lawyer</button>
             
         </div>
- 
-};
+    );
+}; 
 
 export default LawyearCard;

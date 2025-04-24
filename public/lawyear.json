@@ -67,7 +67,7 @@
       "experience": "13 years",
       "licenseNumber": "LAW-61827",
       "availableDays": ["Monday", "Wednesday", "Thursday"],
-       "availability": "Not Available"
+       "availability": "Available"
     },
     {
       
@@ -95,13 +95,13 @@
       "experience": "8 years",
       "licenseNumber": "LAW-80843",
       "availableDays": ["Tuesday", "Thursday"],
-       "availability": "Not Available"
+       "availability": " Available"
     },
     {
       "image": "https://i.ibb.co.com/mVFFFM3R/istockphoto-1587604256-612x612.jpg",
       "name": "Bradley Lane",
       "speciality": "Constitutional Law",
-      "experience": "17 years",
+      "experience": "17 years ",
       "licenseNumber": "LAW-19473",
       "availableDays": ["Monday", "Wednesday", "Friday"],
        "availability": "Available"

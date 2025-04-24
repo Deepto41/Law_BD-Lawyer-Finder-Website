@@ -4,6 +4,7 @@ import { Outlet } from 'react-router';
 import Footer from '../Footer/Footer';
 import { useLocation } from 'react-router';
 
+
 const Root = () => {
 
     const location =useLocation();
@@ -20,6 +21,7 @@ const Root = () => {
             <Outlet></Outlet>
             </Suspense>
           {!hideFooterFromContact && <Footer></Footer>}
+   
         </div>
     );
 };

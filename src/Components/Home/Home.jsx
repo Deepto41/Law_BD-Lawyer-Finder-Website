@@ -21,6 +21,7 @@ const fetchdata =fetch('/lawyear.json')
            <Lawyear fetchdata={fetchdata} ></Lawyear>
            </Suspense>
            <Animation></Animation>
+          
            
         </div>
     );

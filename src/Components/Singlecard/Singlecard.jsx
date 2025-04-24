@@ -10,7 +10,7 @@ const Singlecard = ({singlecard}) => {
 
 
     return (
-        <div className='mb-8 w-11/12 mx-auto justify-center items-center grid lg:grid-cols-2 grid-cols-1 '>
+        <div className='mb-8 w-11/12 mx-auto justify-center items-center '>
 
         <div className='flex border-indigo-100  shadow-lg rounded-lg'>
             <div className='p-2'>

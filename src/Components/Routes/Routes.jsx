@@ -31,7 +31,10 @@ export const router = createBrowserRouter([
         },
         {
          path:'mybookings',
+         loader:()=> fetch('/lawyear.json'),
          Component: MyBookings,
+         HydrateFallback:<span className="loading loading-bars loading-xl justify-center items-centerml lg:ml-150 "></span>
+         
         },
         {
             path:'blogs',

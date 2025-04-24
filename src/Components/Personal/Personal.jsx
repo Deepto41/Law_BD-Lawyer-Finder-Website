@@ -1,15 +1,17 @@
 import React from 'react';
-import { useLoaderData, useParams, } from 'react-router';
+import { Link, useLoaderData, useParams, } from 'react-router';
+import { ToastContainer, toast } from 'react-toastify';
 
 
 
 const Personal = () => {
+     const notify = () => toast("Wow so easy!");
     const data=useLoaderData();
    
 const {licenseNumber}= useParams();
    
     const singledata= data.find(single=>single.licenseNumber=== licenseNumber)
- console.log(singledata);
+
 
  const{name,image,speciality, experience,availableDays}=singledata;
     return (
@@ -51,7 +53,9 @@ const {licenseNumber}= useParams();
                     <p className='text-md font-bold text-green-400'><small>Lawyer  Available Today</small></p>
                 </div>
                 <p className='text-md text-center text-amber-400 bg-amber-100 rounded-xl mb-4'><small>Due to high patient volume, we are currently accepting appointments for today only. We appreciate your understanding and cooperation.</small></p>
-                <button className='bg-[#0EA106] text-white rounded-3xl w-full p-1 mb-4'>Book Appointment Now</button>
+                
+                <Link to={'/mybookings'}><button onClick={notify} className='bg-[#0EA106] cursor-pointer text-white rounded-3xl w-full p-1 mb-4'>Book Appointment Now</button></Link>
+                       <ToastContainer />
             </div>
             
             

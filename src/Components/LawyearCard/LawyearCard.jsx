@@ -17,13 +17,18 @@ if(showall){
 }, [lawyeardata,showall])
 
     return (
+
+         
         <div>
+        <div className='grid lg:grid-cols-2 grid-cols-1'>
    
    {
     lawyearCard.map(singlecard=><Singlecard key={singlecard.name} singlecard={singlecard}></Singlecard>)
        }
-     <button className='btn bg-[#0EA106] text-white rounded-3xl lg:ml-140 md:ml-60 ml-30' onClick={()=>setShowall(!showall)}>Show All Lawyer</button>
-            
+   
+
+        </div>
+        <button className='btn bg-[#0EA106] text-white rounded-3xl lg:ml-140 md:ml-60 ml-30' onClick={()=>setShowall(!showall)}>Show All Lawyer</button>
         </div>
     );
 }; 

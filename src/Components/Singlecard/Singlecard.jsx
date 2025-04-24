@@ -1,8 +1,12 @@
 import React from 'react';
+import { Link } from 'react-router';
+
 
 
 const Singlecard = ({singlecard}) => {
-console.log(singlecard)
+  
+
+    
 
 
     return (
@@ -27,7 +31,7 @@ console.log(singlecard)
         <p className='text-[#0F0F0F80]'><small>{singlecard.speciality}</small></p>
         <p className='text-[#0F0F0F80] mb-2'><small>{singlecard.licenseNumber}</small></p>
 
-     <button className='btn text-blue-400 rounded-2xl w-70'>View Details</button>
+       <Link to={`personal/details/${singlecard.licenseNumber}`}><button  className='btn text-blue-400 rounded-2xl w-70'>View Details</button></Link>
       </div>
 
       </div>

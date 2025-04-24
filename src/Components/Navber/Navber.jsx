@@ -42,5 +42,6 @@ const Navber = () => {
         </div>
     );
 };
+<a className="btn bg-[#0EA106] text-white rounded-3xl">Contact Now</a>
 
 export default Navber;

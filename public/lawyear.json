@@ -1,0 +1,119 @@
+[
+    { 
+      "image": "https://i.ibb.co.com/wNmbkcVj/Whats-App-Image-2023-04-22-at-1-53-43-AM.jpg",
+      "name": " James Whitman",
+      "speciality": "Criminal Law",
+      "experience": "14 years",
+      "licenseNumber": "LAW-84501",
+      "availableDays": ["Monday", "Wednesday", "Friday"],
+      "availability": "Available"
+    },
+    {
+     
+      "image": "https://i.ibb.co.com/Q3jGQKds/59e4b523a0820c94b344f5bd93a2de55.jpg",
+      "name": " Grace Howell",
+      "speciality": "Family Law",
+      "experience": "10 years",
+      "licenseNumber": "LAW-10284",
+      "availableDays": ["Tuesday", "Thursday"],
+       "availability": "Available"
+    },
+
+    {  
+      "image": "https://i.ibb.co.com/nqt4dr8F/1017731p.jpg",
+      "name": " Robert King",
+      "speciality": "Corporate Law",
+      "experience": "16 years",
+      "licenseNumber": "LAW-90023",
+      "availableDays": ["Wednesday", "Thursday", "Friday"],
+       "availability": "Available"
+    },
+    {
+      
+      "image": "https://i.ibb.co.com/6JNnN3Qq/360-F-157631844-SCM8u-Fh-Zf1zma-Ms-UTo-Q4nfs0yl-KTKStd.jpg",
+      "name": "Nina Alvarez",
+      "speciality": "Immigration Law",
+      "experience": "7 years",
+      "licenseNumber": "LAW-74389",
+      "availableDays": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+       "availability": "Not Available"
+      
+    },
+    {
+    
+      "image": "https://i.ibb.co.com/QFp2Q30C/images.jpg",
+      "name": " Victor Chen",
+      "speciality": "Intellectual Property",
+      "experience": "12 years",
+      "licenseNumber": "LAW-38720",
+      "availableDays": ["Tuesday", "Friday"],
+       "availability": "Available"
+    },
+    {
+     
+      "image": "https://i.ibb.co.com/v6brV5FB/depositphotos-63268893-stock-photo-handsome-businessman-portrait.webp",
+      "name": " Rachel Simmons",
+      "speciality": "Environmental Law",
+      "experience": "9 years",
+      "licenseNumber": "LAW-50473",
+      "availableDays": ["Monday", "Tuesday"],
+       "availability": "Available"
+    },
+    { 
+     
+      "image": "https://i.ibb.co.com/zVj28nV7/360-F-602284189-Hwz111-B8-Lk-Cg-Iaxl-IKgmg-Zr4-CKE2-BStk.jpg",
+      "name": " Daniel Morris",
+      "speciality": "Tax Law",
+      "experience": "13 years",
+      "licenseNumber": "LAW-61827",
+      "availableDays": ["Monday", "Wednesday", "Thursday"],
+       "availability": "Not Available"
+    },
+    {
+      
+      "image": "https://i.ibb.co.com/q3D5XvpR/images-1.jpg",
+      "name": " Lena Brooks",
+      "speciality": "Labor Law",
+      "experience": "11 years",
+      "licenseNumber": "LAW-33167",
+      "availableDays": ["Wednesday", "Friday"],
+       "availability": "Available"
+    },
+    {
+      "image": "https://i.ibb.co.com/mrk8q54s/african-american-male-lawyer-in-professional-office-setting-smiling-and-confident-business-attire-le.jpg",
+      "name": " Samuel O'Connor",
+      "speciality": "Civil Litigation",
+      "experience": "15 years",
+      "licenseNumber": "LAW-22091",
+      "availableDays": ["Monday", "Tuesday", "Wednesday", "Thursday"],
+       "availability": "Available"
+    },
+    {
+      "image": "https://i.ibb.co.com/XZhhXMTr/images-2.jpg",
+      "name": " Fiona Clarke",
+      "speciality": "Real Estate Law",
+      "experience": "8 years",
+      "licenseNumber": "LAW-80843",
+      "availableDays": ["Tuesday", "Thursday"],
+       "availability": "Not Available"
+    },
+    {
+      "image": "https://i.ibb.co.com/mVFFFM3R/istockphoto-1587604256-612x612.jpg",
+      "name": "Bradley Lane",
+      "speciality": "Constitutional Law",
+      "experience": "17 years",
+      "licenseNumber": "LAW-19473",
+      "availableDays": ["Monday", "Wednesday", "Friday"],
+       "availability": "Available"
+    },
+    {
+      "image": "https://i.ibb.co.com/Q31kr642/istockphoto-1272687005-612x612.jpg",
+      "name": " Monica Delgado",
+      "speciality": "Health Law",
+      "experience": "6 years",
+      "licenseNumber": "LAW-62591",
+      "availableDays": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+       "availability": "Available"
+    }
+  ]
+  

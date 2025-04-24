@@ -17,6 +17,7 @@ export const router = createBrowserRouter([
   {
     path: "/",
     Component: Root,
+   
     errorElement: <Errorelement></Errorelement>,
     children:[
         {

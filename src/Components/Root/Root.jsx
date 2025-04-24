@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { Suspense } from 'react';
 import Header from '../Header/Header';
 import { Outlet } from 'react-router';
 import Footer from '../Footer/Footer';
@@ -16,7 +16,9 @@ const Root = () => {
     return (
         <div>
             <Header></Header>
+            <Suspense fallback={<span className="loading loading-bars loading-xl "></span>}>
             <Outlet></Outlet>
+            </Suspense>
           {!hideFooterFromContact && <Footer></Footer>}
         </div>
     );

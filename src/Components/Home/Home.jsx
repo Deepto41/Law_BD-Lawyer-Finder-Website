@@ -17,7 +17,7 @@ const fetchdata =fetch('/lawyear.json')
         <div>
         
           <Banner></Banner>
-           <Suspense fallback={<span className="loading loading-bars loading-xl "></span>}>
+           <Suspense fallback={<span className="loading loading-bars loading-xl justify-center items-centerml lg:ml-150 "></span>}>
            <Lawyear fetchdata={fetchdata} ></Lawyear>
            </Suspense>
            <Animation></Animation>

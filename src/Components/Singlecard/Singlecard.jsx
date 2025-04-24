@@ -1,5 +1,6 @@
 import React from 'react';
 
+
 const Singlecard = ({singlecard}) => {
 console.log(singlecard)
 
@@ -25,10 +26,12 @@ console.log(singlecard)
         <h3 className='font-bold text-xl mt-2'>{singlecard.name}</h3>
         <p className='text-[#0F0F0F80]'><small>{singlecard.speciality}</small></p>
         <p className='text-[#0F0F0F80] mb-2'><small>{singlecard.licenseNumber}</small></p>
-        <button className='btn text-blue-400 rounded-2xl w-70'>View Details</button>
+
+     <button className='btn text-blue-400 rounded-2xl w-70'>View Details</button>
       </div>
 
       </div>
+            
             
         </div>
     );

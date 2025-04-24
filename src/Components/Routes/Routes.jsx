@@ -10,6 +10,7 @@ import Home from '../Home/Home';
 import MyBookings from '../My-Bookings/MyBookings';
 import Blogs from '../Blogs/Blogs';
 import Contact from '../Contact/Contact';
+import Personal from '../Personal/Personal';
 
 
 
@@ -41,7 +42,8 @@ export const router = createBrowserRouter([
             errorElement:<Contact></Contact>,
           Component: Contact,
 
-        }
+        },
+       
     ]
   },
 ]);

@@ -48,6 +48,7 @@ export const router = createBrowserRouter([
           loader: ()=> fetch('/lawyear.json'),
          HydrateFallback:<span className="loading loading-bars loading-xl justify-center items-centerml lg:ml-150 "></span>,
           Component: Personal,
+         
         }
        
     ]

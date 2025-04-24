@@ -3,7 +3,8 @@ import React from 'react';
 const MyBookings = () => {
     return (
         <div>
-            <h3>This is my booking</h3>
+            <h3 className='text-center font-bold text-3xl mb-5'>My Today Appointments</h3>
+            <p className='text-center text-[#0F0F0F80]'><small>Our platform connects you with verified, experienced Lawyers across various specialties — all at your convenience.</small></p>
         </div>
     );
 };

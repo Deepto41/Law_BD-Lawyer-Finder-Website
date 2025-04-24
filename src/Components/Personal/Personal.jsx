@@ -5,7 +5,7 @@ import { ToastContainer, toast } from 'react-toastify';
 
 
 const Personal = () => {
-     const notify = () => toast("Wow so easy!");
+     const notify = () => toast("lawyer added !");
     const data=useLoaderData();
    
 const {licenseNumber}= useParams();

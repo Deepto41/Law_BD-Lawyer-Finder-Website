@@ -28,7 +28,7 @@ if(showall){
    
 
         </div>
-        <button className='btn bg-[#0EA106] text-white rounded-3xl lg:ml-140 md:ml-60 ml-30' onClick={()=>setShowall(!showall)}>Show All Lawyer</button>
+        <button className='btn bg-[#0EA106] text-white rounded-3xl lg:ml-140 md:ml-60 ml-40' onClick={()=>setShowall(!showall)}>Show All Lawyer</button>
         </div>
     );
 }; 
